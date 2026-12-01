@@ -10,6 +10,6 @@ namespace Projet_WinUI_CombatDonjon.Data.Data
         List<Partie> GetParties();
 
         void AjouterPartie(Partie partie);
-        void SupprimerPartie(Partie partie);
+        void SupprimerPartie(int partieId);
     }
 }

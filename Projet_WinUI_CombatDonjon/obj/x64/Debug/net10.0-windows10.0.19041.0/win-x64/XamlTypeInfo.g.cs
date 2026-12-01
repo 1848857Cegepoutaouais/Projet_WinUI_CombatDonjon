@@ -226,7 +226,7 @@ namespace Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo
         
         private void InitTypeTables()
         {
-            _typeNameTable = new string[56];
+            _typeNameTable = new string[57];
             _typeNameTable[0] = "Microsoft.UI.Xaml.Controls.XamlControlsResources";
             _typeNameTable[1] = "Microsoft.UI.Xaml.ResourceDictionary";
             _typeNameTable[2] = "Object";
@@ -262,29 +262,30 @@ namespace Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo
             _typeNameTable[32] = "Projet_WinUI_CombatDonjon.Views.PageChargerPartie";
             _typeNameTable[33] = "Microsoft.UI.Xaml.Controls.Page";
             _typeNameTable[34] = "Microsoft.UI.Xaml.Controls.UserControl";
-            _typeNameTable[35] = "Projet_WinUI_CombatDonjon.Views.PageCombat";
-            _typeNameTable[36] = "Projet_WinUI_CombatDonjon.Views.PageNouvPartie";
-            _typeNameTable[37] = "Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageNouvPartie";
-            _typeNameTable[38] = "Projet_WinUI_CombatDonjon.ViewModels.ViewModelBase";
-            _typeNameTable[39] = "Microsoft.UI.Xaml.Controls.ItemsView";
-            _typeNameTable[40] = "Int32";
-            _typeNameTable[41] = "Microsoft.UI.Xaml.IElementFactory";
-            _typeNameTable[42] = "Microsoft.UI.Xaml.Controls.ItemCollectionTransitionProvider";
-            _typeNameTable[43] = "Microsoft.UI.Xaml.Controls.Layout";
-            _typeNameTable[44] = "Microsoft.UI.Xaml.Controls.ScrollView";
-            _typeNameTable[45] = "System.Collections.Generic.IReadOnlyList`1<Object>";
-            _typeNameTable[46] = "Microsoft.UI.Xaml.Controls.ItemsViewSelectionMode";
-            _typeNameTable[47] = "Microsoft.UI.Xaml.Controls.Primitives.IScrollController";
-            _typeNameTable[48] = "Projet_WinUI_CombatDonjon.Views.PageNouvPerso";
-            _typeNameTable[49] = "Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageNouvPerso";
-            _typeNameTable[50] = "System.Collections.Generic.IReadOnlyList`1<Projet_WinUI_CombatDonjon.Data.Models.Classes.TypeClasse>";
-            _typeNameTable[51] = "Projet_WinUI_CombatDonjon.Data.Models.Classes.TypeClasse";
-            _typeNameTable[52] = "Projet_WinUI_CombatDonjon.Views.PageTitre";
-            _typeNameTable[53] = "Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageTitre";
-            _typeNameTable[54] = "Microsoft.UI.Xaml.Controls.TreeViewNode";
-            _typeNameTable[55] = "System.Collections.Generic.IList`1<Microsoft.UI.Xaml.Controls.TreeViewNode>";
+            _typeNameTable[35] = "Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageChargerPartie";
+            _typeNameTable[36] = "Projet_WinUI_CombatDonjon.ViewModels.ViewModelBase";
+            _typeNameTable[37] = "Projet_WinUI_CombatDonjon.Views.PageCombat";
+            _typeNameTable[38] = "Microsoft.UI.Xaml.Controls.ItemsView";
+            _typeNameTable[39] = "Int32";
+            _typeNameTable[40] = "Microsoft.UI.Xaml.IElementFactory";
+            _typeNameTable[41] = "Microsoft.UI.Xaml.Controls.ItemCollectionTransitionProvider";
+            _typeNameTable[42] = "Microsoft.UI.Xaml.Controls.Layout";
+            _typeNameTable[43] = "Microsoft.UI.Xaml.Controls.ScrollView";
+            _typeNameTable[44] = "System.Collections.Generic.IReadOnlyList`1<Object>";
+            _typeNameTable[45] = "Microsoft.UI.Xaml.Controls.ItemsViewSelectionMode";
+            _typeNameTable[46] = "Microsoft.UI.Xaml.Controls.Primitives.IScrollController";
+            _typeNameTable[47] = "Projet_WinUI_CombatDonjon.Views.PageNouvPartie";
+            _typeNameTable[48] = "Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageNouvPartie";
+            _typeNameTable[49] = "Projet_WinUI_CombatDonjon.Views.PageNouvPerso";
+            _typeNameTable[50] = "Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageNouvPerso";
+            _typeNameTable[51] = "System.Collections.Generic.IReadOnlyList`1<Projet_WinUI_CombatDonjon.Data.Models.Classes.TypeClasse>";
+            _typeNameTable[52] = "Projet_WinUI_CombatDonjon.Data.Models.Classes.TypeClasse";
+            _typeNameTable[53] = "Projet_WinUI_CombatDonjon.Views.PageTitre";
+            _typeNameTable[54] = "Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageTitre";
+            _typeNameTable[55] = "Microsoft.UI.Xaml.Controls.TreeViewNode";
+            _typeNameTable[56] = "System.Collections.Generic.IList`1<Microsoft.UI.Xaml.Controls.TreeViewNode>";
 
-            _typeTable = new global::System.Type[56];
+            _typeTable = new global::System.Type[57];
             _typeTable[0] = typeof(global::Microsoft.UI.Xaml.Controls.XamlControlsResources);
             _typeTable[1] = typeof(global::Microsoft.UI.Xaml.ResourceDictionary);
             _typeTable[2] = typeof(global::System.Object);
@@ -320,27 +321,28 @@ namespace Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo
             _typeTable[32] = typeof(global::Projet_WinUI_CombatDonjon.Views.PageChargerPartie);
             _typeTable[33] = typeof(global::Microsoft.UI.Xaml.Controls.Page);
             _typeTable[34] = typeof(global::Microsoft.UI.Xaml.Controls.UserControl);
-            _typeTable[35] = typeof(global::Projet_WinUI_CombatDonjon.Views.PageCombat);
-            _typeTable[36] = typeof(global::Projet_WinUI_CombatDonjon.Views.PageNouvPartie);
-            _typeTable[37] = typeof(global::Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageNouvPartie);
-            _typeTable[38] = typeof(global::Projet_WinUI_CombatDonjon.ViewModels.ViewModelBase);
-            _typeTable[39] = typeof(global::Microsoft.UI.Xaml.Controls.ItemsView);
-            _typeTable[40] = typeof(global::System.Int32);
-            _typeTable[41] = typeof(global::Microsoft.UI.Xaml.IElementFactory);
-            _typeTable[42] = typeof(global::Microsoft.UI.Xaml.Controls.ItemCollectionTransitionProvider);
-            _typeTable[43] = typeof(global::Microsoft.UI.Xaml.Controls.Layout);
-            _typeTable[44] = typeof(global::Microsoft.UI.Xaml.Controls.ScrollView);
-            _typeTable[45] = typeof(global::System.Collections.Generic.IReadOnlyList<global::System.Object>);
-            _typeTable[46] = typeof(global::Microsoft.UI.Xaml.Controls.ItemsViewSelectionMode);
-            _typeTable[47] = typeof(global::Microsoft.UI.Xaml.Controls.Primitives.IScrollController);
-            _typeTable[48] = typeof(global::Projet_WinUI_CombatDonjon.Views.PageNouvPerso);
-            _typeTable[49] = typeof(global::Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageNouvPerso);
-            _typeTable[50] = typeof(global::System.Collections.Generic.IReadOnlyList<global::Projet_WinUI_CombatDonjon.Data.Models.Classes.TypeClasse>);
-            _typeTable[51] = typeof(global::Projet_WinUI_CombatDonjon.Data.Models.Classes.TypeClasse);
-            _typeTable[52] = typeof(global::Projet_WinUI_CombatDonjon.Views.PageTitre);
-            _typeTable[53] = typeof(global::Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageTitre);
-            _typeTable[54] = typeof(global::Microsoft.UI.Xaml.Controls.TreeViewNode);
-            _typeTable[55] = typeof(global::System.Collections.Generic.IList<global::Microsoft.UI.Xaml.Controls.TreeViewNode>);
+            _typeTable[35] = typeof(global::Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageChargerPartie);
+            _typeTable[36] = typeof(global::Projet_WinUI_CombatDonjon.ViewModels.ViewModelBase);
+            _typeTable[37] = typeof(global::Projet_WinUI_CombatDonjon.Views.PageCombat);
+            _typeTable[38] = typeof(global::Microsoft.UI.Xaml.Controls.ItemsView);
+            _typeTable[39] = typeof(global::System.Int32);
+            _typeTable[40] = typeof(global::Microsoft.UI.Xaml.IElementFactory);
+            _typeTable[41] = typeof(global::Microsoft.UI.Xaml.Controls.ItemCollectionTransitionProvider);
+            _typeTable[42] = typeof(global::Microsoft.UI.Xaml.Controls.Layout);
+            _typeTable[43] = typeof(global::Microsoft.UI.Xaml.Controls.ScrollView);
+            _typeTable[44] = typeof(global::System.Collections.Generic.IReadOnlyList<global::System.Object>);
+            _typeTable[45] = typeof(global::Microsoft.UI.Xaml.Controls.ItemsViewSelectionMode);
+            _typeTable[46] = typeof(global::Microsoft.UI.Xaml.Controls.Primitives.IScrollController);
+            _typeTable[47] = typeof(global::Projet_WinUI_CombatDonjon.Views.PageNouvPartie);
+            _typeTable[48] = typeof(global::Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageNouvPartie);
+            _typeTable[49] = typeof(global::Projet_WinUI_CombatDonjon.Views.PageNouvPerso);
+            _typeTable[50] = typeof(global::Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageNouvPerso);
+            _typeTable[51] = typeof(global::System.Collections.Generic.IReadOnlyList<global::Projet_WinUI_CombatDonjon.Data.Models.Classes.TypeClasse>);
+            _typeTable[52] = typeof(global::Projet_WinUI_CombatDonjon.Data.Models.Classes.TypeClasse);
+            _typeTable[53] = typeof(global::Projet_WinUI_CombatDonjon.Views.PageTitre);
+            _typeTable[54] = typeof(global::Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageTitre);
+            _typeTable[55] = typeof(global::Microsoft.UI.Xaml.Controls.TreeViewNode);
+            _typeTable[56] = typeof(global::System.Collections.Generic.IList<global::Microsoft.UI.Xaml.Controls.TreeViewNode>);
         }
 
         private int LookupTypeIndexByName(string typeName)
@@ -382,17 +384,17 @@ namespace Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo
         private object Activate_28_InfoBadge() { return new global::Microsoft.UI.Xaml.Controls.InfoBadge(); }
         private object Activate_30_MainWindow() { return new global::Projet_WinUI_CombatDonjon.MainWindow(); }
         private object Activate_32_PageChargerPartie() { return new global::Projet_WinUI_CombatDonjon.Views.PageChargerPartie(); }
-        private object Activate_35_PageCombat() { return new global::Projet_WinUI_CombatDonjon.Views.PageCombat(); }
-        private object Activate_36_PageNouvPartie() { return new global::Projet_WinUI_CombatDonjon.Views.PageNouvPartie(); }
-        private object Activate_38_ViewModelBase() { return new global::Projet_WinUI_CombatDonjon.ViewModels.ViewModelBase(); }
-        private object Activate_39_ItemsView() { return new global::Microsoft.UI.Xaml.Controls.ItemsView(); }
-        private object Activate_42_ItemCollectionTransitionProvider() { return new global::Microsoft.UI.Xaml.Controls.ItemCollectionTransitionProvider(); }
-        private object Activate_44_ScrollView() { return new global::Microsoft.UI.Xaml.Controls.ScrollView(); }
-        private object Activate_48_PageNouvPerso() { return new global::Projet_WinUI_CombatDonjon.Views.PageNouvPerso(); }
-        private object Activate_49_VMPageNouvPerso() { return new global::Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageNouvPerso(); }
-        private object Activate_52_PageTitre() { return new global::Projet_WinUI_CombatDonjon.Views.PageTitre(); }
-        private object Activate_53_VMPageTitre() { return new global::Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageTitre(); }
-        private object Activate_54_TreeViewNode() { return new global::Microsoft.UI.Xaml.Controls.TreeViewNode(); }
+        private object Activate_36_ViewModelBase() { return new global::Projet_WinUI_CombatDonjon.ViewModels.ViewModelBase(); }
+        private object Activate_37_PageCombat() { return new global::Projet_WinUI_CombatDonjon.Views.PageCombat(); }
+        private object Activate_38_ItemsView() { return new global::Microsoft.UI.Xaml.Controls.ItemsView(); }
+        private object Activate_41_ItemCollectionTransitionProvider() { return new global::Microsoft.UI.Xaml.Controls.ItemCollectionTransitionProvider(); }
+        private object Activate_43_ScrollView() { return new global::Microsoft.UI.Xaml.Controls.ScrollView(); }
+        private object Activate_47_PageNouvPartie() { return new global::Projet_WinUI_CombatDonjon.Views.PageNouvPartie(); }
+        private object Activate_49_PageNouvPerso() { return new global::Projet_WinUI_CombatDonjon.Views.PageNouvPerso(); }
+        private object Activate_50_VMPageNouvPerso() { return new global::Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageNouvPerso(); }
+        private object Activate_53_PageTitre() { return new global::Projet_WinUI_CombatDonjon.Views.PageTitre(); }
+        private object Activate_54_VMPageTitre() { return new global::Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageTitre(); }
+        private object Activate_55_TreeViewNode() { return new global::Microsoft.UI.Xaml.Controls.TreeViewNode(); }
         private void StaticInitializer_0_XamlControlsResources() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.XamlControlsResources).TypeHandle);
         private void StaticInitializer_4_NavigationView() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.NavigationView).TypeHandle);
         private void StaticInitializer_6_NavigationViewPaneDisplayMode() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.NavigationViewPaneDisplayMode).TypeHandle);
@@ -410,25 +412,26 @@ namespace Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo
         private void StaticInitializer_28_InfoBadge() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.InfoBadge).TypeHandle);
         private void StaticInitializer_30_MainWindow() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Projet_WinUI_CombatDonjon.MainWindow).TypeHandle);
         private void StaticInitializer_32_PageChargerPartie() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Projet_WinUI_CombatDonjon.Views.PageChargerPartie).TypeHandle);
-        private void StaticInitializer_35_PageCombat() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Projet_WinUI_CombatDonjon.Views.PageCombat).TypeHandle);
-        private void StaticInitializer_36_PageNouvPartie() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Projet_WinUI_CombatDonjon.Views.PageNouvPartie).TypeHandle);
-        private void StaticInitializer_37_VMPageNouvPartie() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageNouvPartie).TypeHandle);
-        private void StaticInitializer_38_ViewModelBase() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Projet_WinUI_CombatDonjon.ViewModels.ViewModelBase).TypeHandle);
-        private void StaticInitializer_39_ItemsView() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.ItemsView).TypeHandle);
-        private void StaticInitializer_42_ItemCollectionTransitionProvider() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.ItemCollectionTransitionProvider).TypeHandle);
-        private void StaticInitializer_43_Layout() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.Layout).TypeHandle);
-        private void StaticInitializer_44_ScrollView() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.ScrollView).TypeHandle);
-        private void StaticInitializer_45_IReadOnlyList() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::System.Collections.Generic.IReadOnlyList<global::System.Object>).TypeHandle);
-        private void StaticInitializer_46_ItemsViewSelectionMode() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.ItemsViewSelectionMode).TypeHandle);
-        private void StaticInitializer_47_IScrollController() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.Primitives.IScrollController).TypeHandle);
-        private void StaticInitializer_48_PageNouvPerso() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Projet_WinUI_CombatDonjon.Views.PageNouvPerso).TypeHandle);
-        private void StaticInitializer_49_VMPageNouvPerso() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageNouvPerso).TypeHandle);
-        private void StaticInitializer_50_IReadOnlyList() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::System.Collections.Generic.IReadOnlyList<global::Projet_WinUI_CombatDonjon.Data.Models.Classes.TypeClasse>).TypeHandle);
-        private void StaticInitializer_51_TypeClasse() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Projet_WinUI_CombatDonjon.Data.Models.Classes.TypeClasse).TypeHandle);
-        private void StaticInitializer_52_PageTitre() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Projet_WinUI_CombatDonjon.Views.PageTitre).TypeHandle);
-        private void StaticInitializer_53_VMPageTitre() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageTitre).TypeHandle);
-        private void StaticInitializer_54_TreeViewNode() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.TreeViewNode).TypeHandle);
-        private void StaticInitializer_55_IList() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::System.Collections.Generic.IList<global::Microsoft.UI.Xaml.Controls.TreeViewNode>).TypeHandle);
+        private void StaticInitializer_35_VMPageChargerPartie() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageChargerPartie).TypeHandle);
+        private void StaticInitializer_36_ViewModelBase() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Projet_WinUI_CombatDonjon.ViewModels.ViewModelBase).TypeHandle);
+        private void StaticInitializer_37_PageCombat() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Projet_WinUI_CombatDonjon.Views.PageCombat).TypeHandle);
+        private void StaticInitializer_38_ItemsView() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.ItemsView).TypeHandle);
+        private void StaticInitializer_41_ItemCollectionTransitionProvider() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.ItemCollectionTransitionProvider).TypeHandle);
+        private void StaticInitializer_42_Layout() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.Layout).TypeHandle);
+        private void StaticInitializer_43_ScrollView() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.ScrollView).TypeHandle);
+        private void StaticInitializer_44_IReadOnlyList() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::System.Collections.Generic.IReadOnlyList<global::System.Object>).TypeHandle);
+        private void StaticInitializer_45_ItemsViewSelectionMode() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.ItemsViewSelectionMode).TypeHandle);
+        private void StaticInitializer_46_IScrollController() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.Primitives.IScrollController).TypeHandle);
+        private void StaticInitializer_47_PageNouvPartie() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Projet_WinUI_CombatDonjon.Views.PageNouvPartie).TypeHandle);
+        private void StaticInitializer_48_VMPageNouvPartie() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageNouvPartie).TypeHandle);
+        private void StaticInitializer_49_PageNouvPerso() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Projet_WinUI_CombatDonjon.Views.PageNouvPerso).TypeHandle);
+        private void StaticInitializer_50_VMPageNouvPerso() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageNouvPerso).TypeHandle);
+        private void StaticInitializer_51_IReadOnlyList() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::System.Collections.Generic.IReadOnlyList<global::Projet_WinUI_CombatDonjon.Data.Models.Classes.TypeClasse>).TypeHandle);
+        private void StaticInitializer_52_TypeClasse() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Projet_WinUI_CombatDonjon.Data.Models.Classes.TypeClasse).TypeHandle);
+        private void StaticInitializer_53_PageTitre() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Projet_WinUI_CombatDonjon.Views.PageTitre).TypeHandle);
+        private void StaticInitializer_54_VMPageTitre() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageTitre).TypeHandle);
+        private void StaticInitializer_55_TreeViewNode() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::Microsoft.UI.Xaml.Controls.TreeViewNode).TypeHandle);
+        private void StaticInitializer_56_IList() => global::System.Runtime.CompilerServices.RuntimeHelpers.RunClassConstructor(typeof(global::System.Collections.Generic.IList<global::Microsoft.UI.Xaml.Controls.TreeViewNode>).TypeHandle);
         private void MapAdd_0_XamlControlsResources(object instance, object key, object item)
         {
             var collection = (global::System.Collections.Generic.IDictionary<global::System.Object, global::System.Object>)instance;
@@ -442,7 +445,7 @@ namespace Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo
             var newItem = (global::System.Object)item;
             collection.Add(newItem);
         }
-        private void VectorAdd_55_IList(object instance, object item)
+        private void VectorAdd_56_IList(object instance, object item)
         {
             var collection = (global::System.Collections.Generic.ICollection<global::Microsoft.UI.Xaml.Controls.TreeViewNode>)instance;
             var newItem = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)item;
@@ -699,6 +702,7 @@ namespace Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo
                 userType = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Microsoft.UI.Xaml.Controls.Page"));
                 userType.Activator = Activate_32_PageChargerPartie;
                 userType.StaticInitializer = StaticInitializer_32_PageChargerPartie;
+                userType.AddMemberName("ViewModel");
                 userType.SetIsLocalType();
                 xamlType = userType;
                 break;
@@ -711,43 +715,34 @@ namespace Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo
                 xamlType = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlSystemBaseType(typeName, type);
                 break;
 
-            case 35:   //  Projet_WinUI_CombatDonjon.Views.PageCombat
-                userType = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Microsoft.UI.Xaml.Controls.Page"));
-                userType.Activator = Activate_35_PageCombat;
-                userType.StaticInitializer = StaticInitializer_35_PageCombat;
-                userType.SetIsLocalType();
-                xamlType = userType;
-                break;
-
-            case 36:   //  Projet_WinUI_CombatDonjon.Views.PageNouvPartie
-                userType = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Microsoft.UI.Xaml.Controls.Page"));
-                userType.Activator = Activate_36_PageNouvPartie;
-                userType.StaticInitializer = StaticInitializer_36_PageNouvPartie;
-                userType.AddMemberName("ViewModel");
-                userType.SetIsLocalType();
-                xamlType = userType;
-                break;
-
-            case 37:   //  Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageNouvPartie
+            case 35:   //  Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageChargerPartie
                 userType = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Projet_WinUI_CombatDonjon.ViewModels.ViewModelBase"));
-                userType.StaticInitializer = StaticInitializer_37_VMPageNouvPartie;
+                userType.StaticInitializer = StaticInitializer_35_VMPageChargerPartie;
                 userType.SetIsReturnTypeStub();
                 userType.SetIsLocalType();
                 xamlType = userType;
                 break;
 
-            case 38:   //  Projet_WinUI_CombatDonjon.ViewModels.ViewModelBase
+            case 36:   //  Projet_WinUI_CombatDonjon.ViewModels.ViewModelBase
                 userType = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Object"));
-                userType.Activator = Activate_38_ViewModelBase;
-                userType.StaticInitializer = StaticInitializer_38_ViewModelBase;
+                userType.Activator = Activate_36_ViewModelBase;
+                userType.StaticInitializer = StaticInitializer_36_ViewModelBase;
                 userType.SetIsLocalType();
                 xamlType = userType;
                 break;
 
-            case 39:   //  Microsoft.UI.Xaml.Controls.ItemsView
+            case 37:   //  Projet_WinUI_CombatDonjon.Views.PageCombat
+                userType = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Microsoft.UI.Xaml.Controls.Page"));
+                userType.Activator = Activate_37_PageCombat;
+                userType.StaticInitializer = StaticInitializer_37_PageCombat;
+                userType.SetIsLocalType();
+                xamlType = userType;
+                break;
+
+            case 38:   //  Microsoft.UI.Xaml.Controls.ItemsView
                 userType = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Microsoft.UI.Xaml.Controls.Control"));
-                userType.Activator = Activate_39_ItemsView;
-                userType.StaticInitializer = StaticInitializer_39_ItemsView;
+                userType.Activator = Activate_38_ItemsView;
+                userType.StaticInitializer = StaticInitializer_38_ItemsView;
                 userType.AddMemberName("ItemsSource");
                 userType.AddMemberName("CurrentItemIndex");
                 userType.AddMemberName("IsItemInvokedEnabled");
@@ -762,47 +757,47 @@ namespace Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo
                 xamlType = userType;
                 break;
 
-            case 40:   //  Int32
+            case 39:   //  Int32
                 xamlType = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlSystemBaseType(typeName, type);
                 break;
 
-            case 41:   //  Microsoft.UI.Xaml.IElementFactory
+            case 40:   //  Microsoft.UI.Xaml.IElementFactory
                 xamlType = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlSystemBaseType(typeName, type);
                 break;
 
-            case 42:   //  Microsoft.UI.Xaml.Controls.ItemCollectionTransitionProvider
+            case 41:   //  Microsoft.UI.Xaml.Controls.ItemCollectionTransitionProvider
                 userType = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Object"));
-                userType.StaticInitializer = StaticInitializer_42_ItemCollectionTransitionProvider;
+                userType.StaticInitializer = StaticInitializer_41_ItemCollectionTransitionProvider;
                 userType.SetIsReturnTypeStub();
                 xamlType = userType;
                 break;
 
-            case 43:   //  Microsoft.UI.Xaml.Controls.Layout
+            case 42:   //  Microsoft.UI.Xaml.Controls.Layout
                 userType = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Microsoft.UI.Xaml.DependencyObject"));
-                userType.StaticInitializer = StaticInitializer_43_Layout;
+                userType.StaticInitializer = StaticInitializer_42_Layout;
                 userType.SetIsReturnTypeStub();
                 xamlType = userType;
                 break;
 
-            case 44:   //  Microsoft.UI.Xaml.Controls.ScrollView
+            case 43:   //  Microsoft.UI.Xaml.Controls.ScrollView
                 userType = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Microsoft.UI.Xaml.Controls.Control"));
-                userType.StaticInitializer = StaticInitializer_44_ScrollView;
+                userType.StaticInitializer = StaticInitializer_43_ScrollView;
                 userType.SetContentPropertyName("Microsoft.UI.Xaml.Controls.ScrollView.Content");
                 userType.AddMemberName("Content");
                 userType.SetIsReturnTypeStub();
                 xamlType = userType;
                 break;
 
-            case 45:   //  System.Collections.Generic.IReadOnlyList`1<Object>
+            case 44:   //  System.Collections.Generic.IReadOnlyList`1<Object>
                 userType = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType(this, typeName, type, null);
-                userType.StaticInitializer = StaticInitializer_45_IReadOnlyList;
+                userType.StaticInitializer = StaticInitializer_44_IReadOnlyList;
                 userType.SetIsReturnTypeStub();
                 xamlType = userType;
                 break;
 
-            case 46:   //  Microsoft.UI.Xaml.Controls.ItemsViewSelectionMode
+            case 45:   //  Microsoft.UI.Xaml.Controls.ItemsViewSelectionMode
                 userType = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("System.Enum"));
-                userType.StaticInitializer = StaticInitializer_46_ItemsViewSelectionMode;
+                userType.StaticInitializer = StaticInitializer_45_ItemsViewSelectionMode;
                 userType.AddEnumValue("None", global::Microsoft.UI.Xaml.Controls.ItemsViewSelectionMode.None);
                 userType.AddEnumValue("Single", global::Microsoft.UI.Xaml.Controls.ItemsViewSelectionMode.Single);
                 userType.AddEnumValue("Multiple", global::Microsoft.UI.Xaml.Controls.ItemsViewSelectionMode.Multiple);
@@ -810,17 +805,34 @@ namespace Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo
                 xamlType = userType;
                 break;
 
-            case 47:   //  Microsoft.UI.Xaml.Controls.Primitives.IScrollController
+            case 46:   //  Microsoft.UI.Xaml.Controls.Primitives.IScrollController
                 userType = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType(this, typeName, type, null);
-                userType.StaticInitializer = StaticInitializer_47_IScrollController;
+                userType.StaticInitializer = StaticInitializer_46_IScrollController;
                 userType.SetIsReturnTypeStub();
                 xamlType = userType;
                 break;
 
-            case 48:   //  Projet_WinUI_CombatDonjon.Views.PageNouvPerso
+            case 47:   //  Projet_WinUI_CombatDonjon.Views.PageNouvPartie
                 userType = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Microsoft.UI.Xaml.Controls.Page"));
-                userType.Activator = Activate_48_PageNouvPerso;
-                userType.StaticInitializer = StaticInitializer_48_PageNouvPerso;
+                userType.Activator = Activate_47_PageNouvPartie;
+                userType.StaticInitializer = StaticInitializer_47_PageNouvPartie;
+                userType.AddMemberName("ViewModel");
+                userType.SetIsLocalType();
+                xamlType = userType;
+                break;
+
+            case 48:   //  Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageNouvPartie
+                userType = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Projet_WinUI_CombatDonjon.ViewModels.ViewModelBase"));
+                userType.StaticInitializer = StaticInitializer_48_VMPageNouvPartie;
+                userType.SetIsReturnTypeStub();
+                userType.SetIsLocalType();
+                xamlType = userType;
+                break;
+
+            case 49:   //  Projet_WinUI_CombatDonjon.Views.PageNouvPerso
+                userType = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Microsoft.UI.Xaml.Controls.Page"));
+                userType.Activator = Activate_49_PageNouvPerso;
+                userType.StaticInitializer = StaticInitializer_49_PageNouvPerso;
                 userType.AddMemberName("ViewModel");
                 userType.AddMemberName("ClasseOptions");
                 userType.AddMemberName("ChoixClasse");
@@ -828,51 +840,51 @@ namespace Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo
                 xamlType = userType;
                 break;
 
-            case 49:   //  Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageNouvPerso
+            case 50:   //  Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageNouvPerso
                 userType = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Projet_WinUI_CombatDonjon.ViewModels.ViewModelBase"));
-                userType.StaticInitializer = StaticInitializer_49_VMPageNouvPerso;
+                userType.StaticInitializer = StaticInitializer_50_VMPageNouvPerso;
                 userType.SetIsReturnTypeStub();
                 userType.SetIsLocalType();
                 xamlType = userType;
                 break;
 
-            case 50:   //  System.Collections.Generic.IReadOnlyList`1<Projet_WinUI_CombatDonjon.Data.Models.Classes.TypeClasse>
+            case 51:   //  System.Collections.Generic.IReadOnlyList`1<Projet_WinUI_CombatDonjon.Data.Models.Classes.TypeClasse>
                 userType = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType(this, typeName, type, null);
-                userType.StaticInitializer = StaticInitializer_50_IReadOnlyList;
+                userType.StaticInitializer = StaticInitializer_51_IReadOnlyList;
                 userType.SetIsReturnTypeStub();
                 xamlType = userType;
                 break;
 
-            case 51:   //  Projet_WinUI_CombatDonjon.Data.Models.Classes.TypeClasse
+            case 52:   //  Projet_WinUI_CombatDonjon.Data.Models.Classes.TypeClasse
                 userType = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("System.Enum"));
-                userType.StaticInitializer = StaticInitializer_51_TypeClasse;
+                userType.StaticInitializer = StaticInitializer_52_TypeClasse;
                 userType.AddEnumValue("Barbare", global::Projet_WinUI_CombatDonjon.Data.Models.Classes.TypeClasse.Barbare);
                 userType.AddEnumValue("Chasseur", global::Projet_WinUI_CombatDonjon.Data.Models.Classes.TypeClasse.Chasseur);
                 userType.AddEnumValue("Mage", global::Projet_WinUI_CombatDonjon.Data.Models.Classes.TypeClasse.Mage);
                 xamlType = userType;
                 break;
 
-            case 52:   //  Projet_WinUI_CombatDonjon.Views.PageTitre
+            case 53:   //  Projet_WinUI_CombatDonjon.Views.PageTitre
                 userType = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Microsoft.UI.Xaml.Controls.Page"));
-                userType.Activator = Activate_52_PageTitre;
-                userType.StaticInitializer = StaticInitializer_52_PageTitre;
+                userType.Activator = Activate_53_PageTitre;
+                userType.StaticInitializer = StaticInitializer_53_PageTitre;
                 userType.AddMemberName("ViewModel");
                 userType.SetIsLocalType();
                 xamlType = userType;
                 break;
 
-            case 53:   //  Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageTitre
+            case 54:   //  Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageTitre
                 userType = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Projet_WinUI_CombatDonjon.ViewModels.ViewModelBase"));
-                userType.StaticInitializer = StaticInitializer_53_VMPageTitre;
+                userType.StaticInitializer = StaticInitializer_54_VMPageTitre;
                 userType.SetIsReturnTypeStub();
                 userType.SetIsLocalType();
                 xamlType = userType;
                 break;
 
-            case 54:   //  Microsoft.UI.Xaml.Controls.TreeViewNode
+            case 55:   //  Microsoft.UI.Xaml.Controls.TreeViewNode
                 userType = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType(this, typeName, type, GetXamlTypeByName("Microsoft.UI.Xaml.DependencyObject"));
-                userType.Activator = Activate_54_TreeViewNode;
-                userType.StaticInitializer = StaticInitializer_54_TreeViewNode;
+                userType.Activator = Activate_55_TreeViewNode;
+                userType.StaticInitializer = StaticInitializer_55_TreeViewNode;
                 userType.AddMemberName("Children");
                 userType.AddMemberName("Content");
                 userType.AddMemberName("Depth");
@@ -884,10 +896,10 @@ namespace Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo
                 xamlType = userType;
                 break;
 
-            case 55:   //  System.Collections.Generic.IList`1<Microsoft.UI.Xaml.Controls.TreeViewNode>
+            case 56:   //  System.Collections.Generic.IList`1<Microsoft.UI.Xaml.Controls.TreeViewNode>
                 userType = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType(this, typeName, type, null);
-                userType.StaticInitializer = StaticInitializer_55_IList;
-                userType.CollectionAdd = VectorAdd_55_IList;
+                userType.StaticInitializer = StaticInitializer_56_IList;
+                userType.CollectionAdd = VectorAdd_56_IList;
                 userType.SetIsReturnTypeStub();
                 xamlType = userType;
                 break;
@@ -1395,10 +1407,15 @@ namespace Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo
             var that = (global::Microsoft.UI.Xaml.Controls.NavigationViewItem)instance;
             that.SelectsOnInvoked = (global::System.Boolean)Value;
         }
-        private object get_48_PageNouvPartie_ViewModel(object instance)
+        private object get_48_PageChargerPartie_ViewModel(object instance)
         {
-            var that = (global::Projet_WinUI_CombatDonjon.Views.PageNouvPartie)instance;
+            var that = (global::Projet_WinUI_CombatDonjon.Views.PageChargerPartie)instance;
             return that.ViewModel;
+        }
+        private void set_48_PageChargerPartie_ViewModel(object instance, object Value)
+        {
+            var that = (global::Projet_WinUI_CombatDonjon.Views.PageChargerPartie)instance;
+            that.ViewModel = (global::Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageChargerPartie)Value;
         }
         private object get_49_ItemsView_ItemsSource(object instance)
         {
@@ -1500,77 +1517,82 @@ namespace Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo
             var that = (global::Microsoft.UI.Xaml.Controls.ItemsView)instance;
             that.VerticalScrollController = (global::Microsoft.UI.Xaml.Controls.Primitives.IScrollController)Value;
         }
-        private object get_61_PageNouvPerso_ViewModel(object instance)
+        private object get_61_PageNouvPartie_ViewModel(object instance)
+        {
+            var that = (global::Projet_WinUI_CombatDonjon.Views.PageNouvPartie)instance;
+            return that.ViewModel;
+        }
+        private object get_62_PageNouvPerso_ViewModel(object instance)
         {
             var that = (global::Projet_WinUI_CombatDonjon.Views.PageNouvPerso)instance;
             return that.ViewModel;
         }
-        private object get_62_PageNouvPerso_ClasseOptions(object instance)
+        private object get_63_PageNouvPerso_ClasseOptions(object instance)
         {
             var that = (global::Projet_WinUI_CombatDonjon.Views.PageNouvPerso)instance;
             return that.ClasseOptions;
         }
-        private object get_63_PageNouvPerso_ChoixClasse(object instance)
+        private object get_64_PageNouvPerso_ChoixClasse(object instance)
         {
             var that = (global::Projet_WinUI_CombatDonjon.Views.PageNouvPerso)instance;
             return that.ChoixClasse;
         }
-        private void set_63_PageNouvPerso_ChoixClasse(object instance, object Value)
+        private void set_64_PageNouvPerso_ChoixClasse(object instance, object Value)
         {
             var that = (global::Projet_WinUI_CombatDonjon.Views.PageNouvPerso)instance;
             that.ChoixClasse = (global::Projet_WinUI_CombatDonjon.Data.Models.Classes.TypeClasse)Value;
         }
-        private object get_64_PageTitre_ViewModel(object instance)
+        private object get_65_PageTitre_ViewModel(object instance)
         {
             var that = (global::Projet_WinUI_CombatDonjon.Views.PageTitre)instance;
             return that.ViewModel;
         }
-        private object get_65_TreeViewNode_Children(object instance)
+        private object get_66_TreeViewNode_Children(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             return that.Children;
         }
-        private object get_66_TreeViewNode_Content(object instance)
+        private object get_67_TreeViewNode_Content(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             return that.Content;
         }
-        private void set_66_TreeViewNode_Content(object instance, object Value)
+        private void set_67_TreeViewNode_Content(object instance, object Value)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             that.Content = (global::System.Object)Value;
         }
-        private object get_67_TreeViewNode_Depth(object instance)
+        private object get_68_TreeViewNode_Depth(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             return that.Depth;
         }
-        private object get_68_TreeViewNode_HasChildren(object instance)
+        private object get_69_TreeViewNode_HasChildren(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             return that.HasChildren;
         }
-        private object get_69_TreeViewNode_HasUnrealizedChildren(object instance)
+        private object get_70_TreeViewNode_HasUnrealizedChildren(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             return that.HasUnrealizedChildren;
         }
-        private void set_69_TreeViewNode_HasUnrealizedChildren(object instance, object Value)
+        private void set_70_TreeViewNode_HasUnrealizedChildren(object instance, object Value)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             that.HasUnrealizedChildren = (global::System.Boolean)Value;
         }
-        private object get_70_TreeViewNode_IsExpanded(object instance)
+        private object get_71_TreeViewNode_IsExpanded(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             return that.IsExpanded;
         }
-        private void set_70_TreeViewNode_IsExpanded(object instance, object Value)
+        private void set_71_TreeViewNode_IsExpanded(object instance, object Value)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             that.IsExpanded = (global::System.Boolean)Value;
         }
-        private object get_71_TreeViewNode_Parent(object instance)
+        private object get_72_TreeViewNode_Parent(object instance)
         {
             var that = (global::Microsoft.UI.Xaml.Controls.TreeViewNode)instance;
             return that.Parent;
@@ -1919,11 +1941,11 @@ namespace Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo
                 xamlMember.Getter = get_47_NavigationViewItem_SelectsOnInvoked;
                 xamlMember.Setter = set_47_NavigationViewItem_SelectsOnInvoked;
                 break;
-            case "Projet_WinUI_CombatDonjon.Views.PageNouvPartie.ViewModel":
-                userType = (global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Projet_WinUI_CombatDonjon.Views.PageNouvPartie");
-                xamlMember = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlMember(this, "ViewModel", "Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageNouvPartie");
-                xamlMember.Getter = get_48_PageNouvPartie_ViewModel;
-                xamlMember.SetIsReadOnly();
+            case "Projet_WinUI_CombatDonjon.Views.PageChargerPartie.ViewModel":
+                userType = (global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Projet_WinUI_CombatDonjon.Views.PageChargerPartie");
+                xamlMember = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlMember(this, "ViewModel", "Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageChargerPartie");
+                xamlMember.Getter = get_48_PageChargerPartie_ViewModel;
+                xamlMember.Setter = set_48_PageChargerPartie_ViewModel;
                 break;
             case "Microsoft.UI.Xaml.Controls.ItemsView.ItemsSource":
                 userType = (global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.ItemsView");
@@ -2008,74 +2030,80 @@ namespace Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo
                 xamlMember.Getter = get_60_ItemsView_VerticalScrollController;
                 xamlMember.Setter = set_60_ItemsView_VerticalScrollController;
                 break;
+            case "Projet_WinUI_CombatDonjon.Views.PageNouvPartie.ViewModel":
+                userType = (global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Projet_WinUI_CombatDonjon.Views.PageNouvPartie");
+                xamlMember = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlMember(this, "ViewModel", "Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageNouvPartie");
+                xamlMember.Getter = get_61_PageNouvPartie_ViewModel;
+                xamlMember.SetIsReadOnly();
+                break;
             case "Projet_WinUI_CombatDonjon.Views.PageNouvPerso.ViewModel":
                 userType = (global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Projet_WinUI_CombatDonjon.Views.PageNouvPerso");
                 xamlMember = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlMember(this, "ViewModel", "Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageNouvPerso");
-                xamlMember.Getter = get_61_PageNouvPerso_ViewModel;
+                xamlMember.Getter = get_62_PageNouvPerso_ViewModel;
                 xamlMember.SetIsReadOnly();
                 break;
             case "Projet_WinUI_CombatDonjon.Views.PageNouvPerso.ClasseOptions":
                 userType = (global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Projet_WinUI_CombatDonjon.Views.PageNouvPerso");
                 xamlMember = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlMember(this, "ClasseOptions", "System.Collections.Generic.IReadOnlyList`1<Projet_WinUI_CombatDonjon.Data.Models.Classes.TypeClasse>");
-                xamlMember.Getter = get_62_PageNouvPerso_ClasseOptions;
+                xamlMember.Getter = get_63_PageNouvPerso_ClasseOptions;
                 xamlMember.SetIsReadOnly();
                 break;
             case "Projet_WinUI_CombatDonjon.Views.PageNouvPerso.ChoixClasse":
                 userType = (global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Projet_WinUI_CombatDonjon.Views.PageNouvPerso");
                 xamlMember = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlMember(this, "ChoixClasse", "Projet_WinUI_CombatDonjon.Data.Models.Classes.TypeClasse");
-                xamlMember.Getter = get_63_PageNouvPerso_ChoixClasse;
-                xamlMember.Setter = set_63_PageNouvPerso_ChoixClasse;
+                xamlMember.Getter = get_64_PageNouvPerso_ChoixClasse;
+                xamlMember.Setter = set_64_PageNouvPerso_ChoixClasse;
                 break;
             case "Projet_WinUI_CombatDonjon.Views.PageTitre.ViewModel":
                 userType = (global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Projet_WinUI_CombatDonjon.Views.PageTitre");
                 xamlMember = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlMember(this, "ViewModel", "Projet_WinUI_CombatDonjon.ViewModels.Pages.VMPageTitre");
-                xamlMember.Getter = get_64_PageTitre_ViewModel;
+                xamlMember.Getter = get_65_PageTitre_ViewModel;
                 xamlMember.SetIsReadOnly();
                 break;
             case "Microsoft.UI.Xaml.Controls.TreeViewNode.Children":
                 userType = (global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.TreeViewNode");
                 xamlMember = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlMember(this, "Children", "System.Collections.Generic.IList`1<Microsoft.UI.Xaml.Controls.TreeViewNode>");
-                xamlMember.Getter = get_65_TreeViewNode_Children;
+                xamlMember.Getter = get_66_TreeViewNode_Children;
                 xamlMember.SetIsReadOnly();
                 break;
             case "Microsoft.UI.Xaml.Controls.TreeViewNode.Content":
                 userType = (global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.TreeViewNode");
                 xamlMember = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlMember(this, "Content", "Object");
                 xamlMember.SetIsDependencyProperty();
-                xamlMember.Getter = get_66_TreeViewNode_Content;
-                xamlMember.Setter = set_66_TreeViewNode_Content;
+                xamlMember.Getter = get_67_TreeViewNode_Content;
+                xamlMember.Setter = set_67_TreeViewNode_Content;
                 break;
             case "Microsoft.UI.Xaml.Controls.TreeViewNode.Depth":
                 userType = (global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.TreeViewNode");
                 xamlMember = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlMember(this, "Depth", "Int32");
                 xamlMember.SetIsDependencyProperty();
-                xamlMember.Getter = get_67_TreeViewNode_Depth;
+                xamlMember.Getter = get_68_TreeViewNode_Depth;
                 xamlMember.SetIsReadOnly();
                 break;
             case "Microsoft.UI.Xaml.Controls.TreeViewNode.HasChildren":
                 userType = (global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.TreeViewNode");
                 xamlMember = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlMember(this, "HasChildren", "Boolean");
                 xamlMember.SetIsDependencyProperty();
-                xamlMember.Getter = get_68_TreeViewNode_HasChildren;
+                xamlMember.Getter = get_69_TreeViewNode_HasChildren;
                 xamlMember.SetIsReadOnly();
                 break;
             case "Microsoft.UI.Xaml.Controls.TreeViewNode.HasUnrealizedChildren":
                 userType = (global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.TreeViewNode");
                 xamlMember = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlMember(this, "HasUnrealizedChildren", "Boolean");
-                xamlMember.Getter = get_69_TreeViewNode_HasUnrealizedChildren;
-                xamlMember.Setter = set_69_TreeViewNode_HasUnrealizedChildren;
+                xamlMember.Getter = get_70_TreeViewNode_HasUnrealizedChildren;
+                xamlMember.Setter = set_70_TreeViewNode_HasUnrealizedChildren;
                 break;
             case "Microsoft.UI.Xaml.Controls.TreeViewNode.IsExpanded":
                 userType = (global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.TreeViewNode");
                 xamlMember = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlMember(this, "IsExpanded", "Boolean");
                 xamlMember.SetIsDependencyProperty();
-                xamlMember.Getter = get_70_TreeViewNode_IsExpanded;
-                xamlMember.Setter = set_70_TreeViewNode_IsExpanded;
+                xamlMember.Getter = get_71_TreeViewNode_IsExpanded;
+                xamlMember.Setter = set_71_TreeViewNode_IsExpanded;
                 break;
             case "Microsoft.UI.Xaml.Controls.TreeViewNode.Parent":
                 userType = (global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlUserType)GetXamlTypeByName("Microsoft.UI.Xaml.Controls.TreeViewNode");
                 xamlMember = new global::Projet_WinUI_CombatDonjon.Projet_WinUI_CombatDonjon_XamlTypeInfo.XamlMember(this, "Parent", "Microsoft.UI.Xaml.Controls.TreeViewNode");
-                xamlMember.Getter = get_71_TreeViewNode_Parent;
+                xamlMember.Getter = get_72_TreeViewNode_Parent;
                 xamlMember.SetIsReadOnly();
                 break;
             }

@@ -19,7 +19,7 @@ namespace Projet_WinUI_CombatDonjon.ViewModels.Pages
 {
     public sealed partial class VMPageChargerPartie : ViewModelBase
     {
-        private readonly IPartieDataProvider _dataProvider;
+        private readonly IPartieDataProvider _partieDataProvider;
         public ObservableCollection<PartieVM> PartieVMs { get; set; } = new ObservableCollection<PartieVM>();
 
         private PartieVM? _partieSelect;
@@ -38,13 +38,25 @@ namespace Projet_WinUI_CombatDonjon.ViewModels.Pages
         }
         public VMPageChargerPartie(IPartieDataProvider partieDataProvider)
         {
-            _dataProvider = partieDataProvider;
+            _partieDataProvider = partieDataProvider;
         }
 
         public void ChargerDonnees()
         {
             PartieVMs.Clear();
-            foreach (Partie partie in _dataProvider)
+            foreach (Partie partie in _partieDataProvider.GetParties())
+            {
+                PartieVMs.Add(new PartieVM(partie));
+            }
+        }
+
+        public void SupprimerPartie()
+        {
+            if (PartieSelect == null) { return; }
+
+            _partieDataProvider.SupprimerPartie(PartieSelect.PartieID);
+            PartieVMs.Remove(PartieSelect);
+            PartieSelect = null;
         }
     }
 }

@@ -7,6 +7,7 @@ using Projet_WinUI_CombatDonjon.Data.Data;
 using Projet_WinUI_CombatDonjon.Data.Models;
 using System;
 using Projet_WinUI_CombatDonjon.Data.Models.Classes;
+using Projet_WinUI_CombatDonjon.Data;
 
 // To learn more about WinUI, the WinUI project structure,
 // and more about our project templates, see: http://aka.ms/winui-project-info.
@@ -18,10 +19,13 @@ namespace Projet_WinUI_CombatDonjon.Views
     /// </summary>
     public sealed partial class PageNouvPartie : Page
     {
+        private readonly CombatDonjonDbContext _context;
         public VMPageNouvPartie ViewModel { get; }
         public PageNouvPartie()
         {
-            ViewModel = new VMPageNouvPartie(new DonjonDataProvider());
+            _context = new CombatDonjonDbContext();
+            IJoueurDataProvider joueurDataProvider = new JoueurDbDataProvider(_context);
+            ViewModel = new VMPageNouvPartie(joueurDataProvider);
             InitializeComponent();
             
         }
@@ -59,14 +63,29 @@ namespace Projet_WinUI_CombatDonjon.Views
             Frame.Navigate(typeof(PageNouvPerso), ViewModel.PersoSelect);
         }
 
-        private void Button_Supprim_Perso_Click(Object sender, RoutedEventArgs e)
+        private async void Button_Supprim_Perso_Click(Object sender, RoutedEventArgs e)
         {
             if (ViewModel.PersoSelect is null)
             {
                 return;
             }
 
-            ViewModel.SupprimPerso();
+            ContentDialog dialogue = new ContentDialog
+            {
+                Title = "Supprimer le personnage",
+                Content = $"Voulez-vous vraiment supprimer {ViewModel.PersoSelect.Nom} ?",
+                PrimaryButtonText = "Supprimer",
+                CloseButtonText = "Annuler",
+                DefaultButton = ContentDialogButton.Close,
+                XamlRoot = this.XamlRoot
+            };
+
+            ContentDialogResult resultat = await dialogue.ShowAsync();
+
+            if (resultat == ContentDialogResult.Primary)
+            {
+                ViewModel.SupprimPerso();
+            }
         }
 
         /// <summary>
@@ -83,13 +102,35 @@ namespace Projet_WinUI_CombatDonjon.Views
             Frame.Navigate(typeof(PageNouvPartie), dPerso);
         }
 
-        private void Button_Nv_Partie_Fin_Click(object sender, RoutedEventArgs e)
+        private async void Button_Nv_Partie_Fin_Click(object sender, RoutedEventArgs e)
         {
-            // Sauvegarder la partie dans la BD
-            // TODO
+            ContentDialog dialogue = new ContentDialog
+            {
+                Title = "Commencer la partie",
+                Content = $"Êtes-vous sûr d'avoir fini la préparation de la partie ?",
+                PrimaryButtonText = "Oui",
+                CloseButtonText = "Non",
+                DefaultButton = ContentDialogButton.Close,
+                XamlRoot = this.XamlRoot
+            };
 
-            // Naviguer vers la page combat
-            Frame.Navigate(typeof(PageCombat));
+            ContentDialogResult resultat = await dialogue.ShowAsync();
+
+            if (resultat == ContentDialogResult.Primary)
+            {
+                // Sauvegarder la partie dans la BD
+                // TODO
+
+                // Naviguer vers la page combat
+                Frame.Navigate(typeof(PageCombat));
+            }
+        }
+
+        // Fin de vie de l'écran : on libère le contexte
+        protected override void OnNavigatedFrom(NavigationEventArgs e)
+        {
+            base.OnNavigatedFrom(e);
+            _context.Dispose();
         }
     }
 }

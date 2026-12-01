@@ -29,6 +29,15 @@ namespace Projet_WinUI_CombatDonjon.Data.Models
             CalculStat();
         }
 
+        public Joueur (int id, string nom, ClasseJoueur classe, int niveau = 0, float xp = 0)
+        {
+            Id = id;
+            Nom = nom;
+            Classe = classe;
+            Niveau = niveau;
+            CalculStat();
+        }
+
         public Joueur(string nom, TypeClasse classe, float pv, float attaque, float defense, float esquive, float acc, float xp, int niveau)
         {
             Nom = nom;

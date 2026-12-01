@@ -1,6 +1,7 @@
 using Microsoft.UI.Xaml;
 using Microsoft.UI.Xaml.Controls;
 using Microsoft.UI.Xaml.Navigation;
+using Projet_WinUI_CombatDonjon.Data;
 using Projet_WinUI_CombatDonjon.Data.Data;
 using Projet_WinUI_CombatDonjon.Data.Models;
 using Projet_WinUI_CombatDonjon.Data.Models.Classes;
@@ -20,9 +21,13 @@ namespace Projet_WinUI_CombatDonjon.Views
     /// </summary>
     public sealed partial class PageChargerPartie : Page
     {
+        private readonly CombatDonjonDbContext _context;
         public VMPageChargerPartie ViewModel { get; set; }
         public PageChargerPartie()
         {
+            _context = new CombatDonjonDbContext();
+            ViewModel = new VMPageChargerPartie(new PartieDbDataProvider(_context));
+
             InitializeComponent();
         }
 
@@ -31,10 +36,26 @@ namespace Projet_WinUI_CombatDonjon.Views
             base.OnNavigatedTo(e);
         }
 
-        private void Button_Suprim_Partie_Click(object sender, RoutedEventArgs e)
+        private async void Button_Suprim_Partie_Click(object sender, RoutedEventArgs e)
         {
             if (ViewModel.PartieSelect is null) { return; }
-            ViewModel.
+
+            ContentDialog dialogue = new ContentDialog
+            {
+                Title = "Supprimer la partie",
+                Content = $"Voulez-vous vraiment supprimer {ViewModel.PartieSelect.PartieNom} ?",
+                PrimaryButtonText = "Supprimer",
+                CloseButtonText = "Annuler",
+                DefaultButton = ContentDialogButton.Close,
+                XamlRoot = this.XamlRoot
+            };
+
+            ContentDialogResult resultat = await dialogue.ShowAsync();
+
+            if (resultat == ContentDialogResult.Primary)
+            {
+                ViewModel.SupprimerPartie();
+            }
         }
     }
 }

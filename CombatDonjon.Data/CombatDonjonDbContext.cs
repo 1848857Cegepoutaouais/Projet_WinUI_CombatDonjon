@@ -54,6 +54,7 @@ namespace Projet_WinUI_CombatDonjon.Data
                 .HasForeignKey(j => j.PartieId)
                 .OnDelete(DeleteBehavior.Cascade);
 
+            // Relation 
             // TODO À continuer
         }
     }

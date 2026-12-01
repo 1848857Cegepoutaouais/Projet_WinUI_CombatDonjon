@@ -11,7 +11,7 @@ namespace Projet_WinUI_CombatDonjon.Data.Data
         List<ClasseJoueur> GetClasseJoueurs();
         void AjouterJoueur(Joueur joueur);
         void SupprimerJoueur(int joueurId);
-        void ModifierJoueur(int id, string nouvNom, ClasseJoueur nouvClasse);
+        void ModifierJoueur(Joueur joueur);
 
     }
 }

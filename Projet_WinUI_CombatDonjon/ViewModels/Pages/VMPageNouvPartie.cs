@@ -10,7 +10,7 @@ namespace Projet_WinUI_CombatDonjon.ViewModels.Pages
 {
     public class VMPageNouvPartie : ViewModelBase
     {
-        private readonly IDonjonDataProvider _dataProvider;
+        private readonly IJoueurDataProvider _joueurDataProvider;
         public ObservableCollection<PersoVM> PersoVMs { get; } = new ObservableCollection<PersoVM>();
 
         private PartieVM _nouvPartie;
@@ -48,9 +48,9 @@ namespace Projet_WinUI_CombatDonjon.ViewModels.Pages
             NouvellePartie = partieVM;
         }
 
-        public VMPageNouvPartie(IDonjonDataProvider donjonDataProvider)
+        public VMPageNouvPartie(IJoueurDataProvider donjonDataProvider)
         {
-            _dataProvider = donjonDataProvider;
+            _joueurDataProvider = donjonDataProvider;
             //NouveauPerso = CreerNouvPerso();
         }
 
@@ -62,7 +62,7 @@ namespace Projet_WinUI_CombatDonjon.ViewModels.Pages
         public void ChargerDonnees()
         {
             PersoVMs.Clear();
-            foreach(Joueur joueur in _dataProvider.GetJoueurs())
+            foreach(Joueur joueur in _joueurDataProvider.GetJoueurs())
             {
                 PersoVMs.Add(new PersoVM(joueur));
             } 
@@ -70,7 +70,7 @@ namespace Projet_WinUI_CombatDonjon.ViewModels.Pages
 
         public void AjouterPerso(PersoVM persoVM)
         {
-            _dataProvider.AjouterJoueur(new Joueur(persoVM.Nom, persoVM.Classe));
+            _joueurDataProvider.AjouterJoueur(new Joueur(persoVM.Nom, persoVM.Classe));
         }
 
         public void ModifierPerso(PersoVM persoVM)
@@ -79,7 +79,8 @@ namespace Projet_WinUI_CombatDonjon.ViewModels.Pages
             {
                 return;
             }
-            _dataProvider.ModifierJoueur(persoVM.Id, persoVM.Nom, persoVM.Classe);
+            Joueur nouvJoueur = new Joueur(persoVM.Id, persoVM.Nom, persoVM.Classe);
+            _joueurDataProvider.ModifierJoueur(nouvJoueur);
         }
 
         public void SupprimPerso()
@@ -89,7 +90,7 @@ namespace Projet_WinUI_CombatDonjon.ViewModels.Pages
                 return;
             }
 
-            _dataProvider.SupprimerJoueur(PersoSelect.Id);
+            _joueurDataProvider.SupprimerJoueur(PersoSelect.Id);
             PersoVMs.Remove(PersoSelect);
             PersoSelect = null;
         }

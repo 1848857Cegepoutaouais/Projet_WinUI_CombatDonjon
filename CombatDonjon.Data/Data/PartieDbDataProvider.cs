@@ -25,8 +25,18 @@ namespace Projet_WinUI_CombatDonjon.Data.Data
         {
             ArgumentNullException.ThrowIfNull(partie);
 
-            partie.PartieId = _prochainIdPartie++;
-            _parties.Add(partie);
+            _context.Parties.Add(partie);
+            _context.SaveChanges();
+        }
+
+        public void SupprimerPartie(int partieId)
+        {
+            Partie? partieASupprimer = _context.Parties.FirstOrDefault(c => c.PartieId == partieId);
+            if (partieASupprimer != null)
+            {
+                _context.Parties.Remove(partieASupprimer);
+                _context.SaveChanges();
+            }
         }
     }
 }

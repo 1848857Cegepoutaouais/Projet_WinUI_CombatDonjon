@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\Travail\\source\\repos\\Projet_WinUI_CombatDonjon\\CombatDonjon.Data\\Projet_WinUI_CombatDonjon.Data.csproj": {}
+    "C:\\Users\\1848857\\source\\repos\\Projet_WinUI_CombatDonjon\\CombatDonjon.Data\\Projet_WinUI_CombatDonjon.Data.csproj": {}
   },
   "projects": {
-    "C:\\Users\\Travail\\source\\repos\\Projet_WinUI_CombatDonjon\\CombatDonjon.Data\\Projet_WinUI_CombatDonjon.Data.csproj": {
+    "C:\\Users\\1848857\\source\\repos\\Projet_WinUI_CombatDonjon\\CombatDonjon.Data\\Projet_WinUI_CombatDonjon.Data.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\Travail\\source\\repos\\Projet_WinUI_CombatDonjon\\CombatDonjon.Data\\Projet_WinUI_CombatDonjon.Data.csproj",
+        "projectUniqueName": "C:\\Users\\1848857\\source\\repos\\Projet_WinUI_CombatDonjon\\CombatDonjon.Data\\Projet_WinUI_CombatDonjon.Data.csproj",
         "projectName": "Projet_WinUI_CombatDonjon.Data",
-        "projectPath": "C:\\Users\\Travail\\source\\repos\\Projet_WinUI_CombatDonjon\\CombatDonjon.Data\\Projet_WinUI_CombatDonjon.Data.csproj",
-        "packagesPath": "C:\\Users\\Travail\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\Travail\\source\\repos\\Projet_WinUI_CombatDonjon\\CombatDonjon.Data\\obj\\",
+        "projectPath": "C:\\Users\\1848857\\source\\repos\\Projet_WinUI_CombatDonjon\\CombatDonjon.Data\\Projet_WinUI_CombatDonjon.Data.csproj",
+        "packagesPath": "C:\\Users\\1848857\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\1848857\\source\\repos\\Projet_WinUI_CombatDonjon\\CombatDonjon.Data\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\Travail\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\1848857\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -45,12 +45,28 @@
           "auditLevel": "low",
           "auditMode": "all"
         },
-        "SdkAnalysisLevel": "11.0.100"
+        "SdkAnalysisLevel": "10.0.300"
       },
       "frameworks": {
         "net10.0": {
           "framework": "net10.0",
           "targetAlias": "net10.0",
+          "dependencies": {
+            "Microsoft.EntityFrameworkCore": {
+              "target": "Package",
+              "version": "[10.0.15, )"
+            },
+            "Microsoft.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[10.0.15, )"
+            },
+            "Microsoft.EntityFrameworkCore.Tools": {
+              "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
+              "suppressParent": "All",
+              "target": "Package",
+              "version": "[10.0.15, )"
+            }
+          },
           "imports": [
             "net461",
             "net462",
@@ -67,7 +83,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.300/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",

@@ -35,33 +35,48 @@
                     Style="{StaticResource DisplayTextBlockStyle}"
                     Text="Projet WinUI : Combat Donjon" />
 
+                <TextBox x:ConnectionId='3'
+                    Header="Nom de la partie"
+                    PlaceholderText="Nom de la partie"
+                                                                                                                         />
+                <ItemsView x:ConnectionId='4' Foreground="Red"                                                                                    >
+                    <ItemsView.Resources>
+                        <SolidColorBrush x:Key="ItemContainerPointerOverBackground" Color="Transparent" />
+                    </ItemsView.Resources>
+                </ItemsView>
+
                 <TextBlock
                     FontFamily="Bahnschrift"
                     FontSize="20"
                     Foreground="White"
                     Text="Liste des personnages" />
 
-                <ListView x:ConnectionId='3'
+                <ListView x:ConnectionId='5'
                     AutomationProperties.Name="Liste des Personnages"
                                                                           
                                                                               >
                     <ListView.ItemTemplate>
                         <DataTemplate                                >
-                            <StackPanel x:ConnectionId='10'
-                                Width="Justify"
+                            <StackPanel x:ConnectionId='12'
+                                Width="Auto"
+                                Margin="2"
                                 Padding="10"
                                 HorizontalAlignment="Left"
                                 Background="#606060"
                                 BorderBrush="#333333"
                                 BorderThickness="4"
                                 Orientation="Horizontal">
-                                <TextBlock x:ConnectionId='11'
+                                <TextBlock x:ConnectionId='13'
+                                    Width="400"
+                                    MinWidth="400"
+                                    Margin="0,0,50,0"
                                     Padding="4"
                                     FontFamily="Bahnschrift"
                                     FontSize="20"
                                     Foreground="White"
                                                                      />
-                                <TextBlock x:ConnectionId='12'
+                                <TextBlock x:ConnectionId='14'
+                                    Width="100"
                                     Padding="4"
                                     HorizontalAlignment="Left"
                                     FontFamily="Bahnschrift"
@@ -73,14 +88,14 @@
                     </ListView.ItemTemplate>
                 </ListView>
                 <StackPanel Orientation="Horizontal" Spacing="8">
-                    <Button x:ConnectionId='5'                               Content="Nouveau Personnage" />
-                    <Button x:ConnectionId='6'                                  Content="Modifier le personnage" />
-                    <Button x:ConnectionId='7'                                    Content="Supprimer le personnage" />
-                    <Button x:ConnectionId='8'                                Content="Default le personnage" />
+                    <Button x:ConnectionId='7'                               Content="Nouveau Personnage" />
+                    <Button x:ConnectionId='8'                                  Content="Modifier le personnage" />
+                    <Button x:ConnectionId='9'                                    Content="Supprimer le personnage" />
+                    <Button x:ConnectionId='10'                                Content="Default le personnage" />
                 </StackPanel>
 
 
-                <Button x:ConnectionId='4'
+                <Button x:ConnectionId='6'
                     x:Name="Button_Nv_Partie_Fin"
                     Width="200"
                     Padding="10"
