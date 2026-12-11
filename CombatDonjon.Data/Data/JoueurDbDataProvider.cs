@@ -26,9 +26,11 @@ namespace Projet_WinUI_CombatDonjon.Data.Data
 
         public List<Joueur> GetJoueurs()
         {
-            return _context.Joueurs
-                .OrderBy(j => j.Id)
-                .ThenByDescending(j => j.Nom).ToList();
+            return _context.Joueurs.OrderBy(j => j.Nom).ToList();
+
+
+                //.OrderBy(j => j.Id)
+                //.ThenByDescending(j => j.Nom).ToList();
         }
 
         public List<ClasseJoueur> GetClasseJoueurs()

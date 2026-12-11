@@ -2,6 +2,7 @@
 {
     public class Barbare : ClasseJoueur
     {
+        public List<Joueur> JoueursClasse { get; set; } = new List<Joueur>();
         public override string? ClasseNom
         {
             get

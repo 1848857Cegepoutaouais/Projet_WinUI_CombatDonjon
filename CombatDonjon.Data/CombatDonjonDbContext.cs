@@ -1,7 +1,9 @@
 ﻿using Microsoft.EntityFrameworkCore;
 using Projet_WinUI_CombatDonjon.Data.Models;
+using Projet_WinUI_CombatDonjon.Data.Models.Classes;
 using System;
 using System.Collections.Generic;
+using System.Globalization;
 using System.Text;
 
 namespace Projet_WinUI_CombatDonjon.Data
@@ -18,6 +20,7 @@ namespace Projet_WinUI_CombatDonjon.Data
 
         public DbSet<Partie> Parties { get; set; }
         public DbSet<Joueur> Joueurs { get; set; }
+        public DbSet<ClasseJoueur> ClasseJoueurs { get; set; }
         public DbSet<Donjon> Donjons { get; set; }
 
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
@@ -54,19 +57,22 @@ namespace Projet_WinUI_CombatDonjon.Data
                 .HasForeignKey(j => j.PartieId)
                 .OnDelete(DeleteBehavior.Cascade);
 
-            // Relation Joueurs-Partie
-            modelBuilder.Entity<Joueur>()
-                .HasOne<Partie>(j => j.Partie)
-                .WithMany(p => p.Joueurs)
-                .HasForeignKey(j => j.PartieId)
-                .OnDelete(DeleteBehavior.Cascade);
+            // Relation ClasseJoueur-Héritage
+            modelBuilder.Entity<ClasseJoueur>()
+                .HasKey(c => c.ClasseNom);
+
+            modelBuilder.Entity<ClasseJoueur>()
+                .HasDiscriminator<string>("TypeClasse")
+                .HasValue<Barbare>("Barbare")
+                .HasValue<Chasseur>("Chasseur")
+                .HasValue<Mage>("Mage");
+
 
             // Relation Joueurs-ClasseJoueurs
             modelBuilder.Entity<Joueur>()
-                .HasOne<ClasseJoueur>(j => j.Classe)
-                .WithMany(p => p.Joueurs)
-                .HasForeignKey(j => j.PartieId)
-                .OnDelete(DeleteBehavior.Cascade);
+                .HasOne(j => j.Classe)
+                .WithMany()
+                .HasForeignKey(j => j.ClasseNom);
             // TODO À continuer
         }
     }

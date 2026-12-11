@@ -8,7 +8,9 @@ namespace Projet_WinUI_CombatDonjon.Data.Models
         // Points de vie maximum du joueur pour ne pas pouvoir guérir plus que les points de vie de départ
         public float MaxPv { get; set; }
         // Classe du joueur 
+        public TypeClasse TypeClasse { get; set; } = TypeClasse.Barbare;
         public ClasseJoueur Classe { get; set; } = new Barbare();
+        public string ClasseNom {  get; set; }
         // Niveau du joueur 
         public int Niveau { get; set; }
         public bool GodMode { get; set; } = false;

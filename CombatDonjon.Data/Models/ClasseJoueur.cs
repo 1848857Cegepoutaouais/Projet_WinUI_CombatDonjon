@@ -4,6 +4,7 @@ namespace Projet_WinUI_CombatDonjon.Data.Models
 {
     public class ClasseJoueur
     {
+        public virtual List<Joueur> JoueursClasse { get; set; } = new List<Joueur>();
         public virtual string? ClasseNom { get; set; }
         
         // Points de vie de base de la classe
