@@ -87,7 +87,6 @@
 
 
             </StackPanel>
-            <TextBlock Text="asd" />
         </StackPanel>
     </Grid>
 </Page>

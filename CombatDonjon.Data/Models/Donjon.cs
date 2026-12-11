@@ -6,6 +6,6 @@
         
         public Partie? Partie { get; set; }
 
-        public Donjon ()
+        //public Donjon() { }
     }
 }

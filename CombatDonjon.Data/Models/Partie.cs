@@ -4,8 +4,8 @@
     {
         public int PartieId { get; set; }
         public string PartieNom {  get; set; }
-        public Donjon PartieDonjon { get; set; }
-        public List<Joueur> Joueurs { get; set; }
+        public Donjon PartieDonjon { get; set; } = new Donjon();
+        public List<Joueur> Joueurs { get; set; } = new List<Joueur>();
         public DateTime DernierLancee { get; set; }
 
         public int DonjonId { get; set; }
@@ -24,6 +24,10 @@
             PartieDonjon = donjon;
             Joueurs = joueurs;
         }
-        
+
+        public Partie(string partieNom = "")
+        {
+            PartieNom = partieNom;
+        }
     }
 }

@@ -47,12 +47,12 @@ namespace Projet_WinUI_CombatDonjon
             _window.Activate();
         }
 
-        private void InitializeDatabase()
+        /*private void InitializeDatabase()
         {
             using CombatDonjonDbContext context = new CombatDonjonDbContext();
             DataSeeder seeder = new DataSeeder(context);
 
             seeder.Seed();
-        }
+        }*/
     }
 }

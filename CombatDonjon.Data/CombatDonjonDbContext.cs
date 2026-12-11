@@ -54,7 +54,19 @@ namespace Projet_WinUI_CombatDonjon.Data
                 .HasForeignKey(j => j.PartieId)
                 .OnDelete(DeleteBehavior.Cascade);
 
-            // Relation 
+            // Relation Joueurs-Partie
+            modelBuilder.Entity<Joueur>()
+                .HasOne<Partie>(j => j.Partie)
+                .WithMany(p => p.Joueurs)
+                .HasForeignKey(j => j.PartieId)
+                .OnDelete(DeleteBehavior.Cascade);
+
+            // Relation Joueurs-ClasseJoueurs
+            modelBuilder.Entity<Joueur>()
+                .HasOne<ClasseJoueur>(j => j.Classe)
+                .WithMany(p => p.Joueurs)
+                .HasForeignKey(j => j.PartieId)
+                .OnDelete(DeleteBehavior.Cascade);
             // TODO À continuer
         }
     }

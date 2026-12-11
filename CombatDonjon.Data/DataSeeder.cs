@@ -34,7 +34,7 @@ namespace Projet_WinUI_CombatDonjon.Data
                 Donjon donjon = new Donjon
                 {
 
-                }
+                };
             }
 
             if (!_context.Parties.Any())
